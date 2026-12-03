@@ -1,0 +1,12 @@
+# Archivos de trabajo, fuentes y QA (no forman parte del sitio publicado)
+/shots/
+/extracted/
+/productos/
+/telefono ayl/
+/*.pdf
+/*.py
+/*.js
+/*.html
+!index.html
+/*.png
+/insta.html
