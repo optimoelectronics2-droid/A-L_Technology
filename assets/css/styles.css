@@ -100,9 +100,9 @@ button{font:inherit;color:inherit}
 .site-nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1.5px;background:var(--red);transition:right .25s}
 .site-nav a:hover::after{right:0}
 .header-actions{display:flex;align-items:center;gap:10px;flex:none}
-.header-ig{display:none;width:44px;height:44px;border:1.5px solid var(--ink);border-radius:50%;align-items:center;justify-content:center;color:var(--ink);text-decoration:none;flex:none;transition:background .22s,color .22s,transform .22s}
-.header-ig .icon{width:19px;height:19px}
-.header-ig:hover{background:var(--ink);color:var(--cream);transform:translateY(-2px)}
+.header-ig{display:none;width:44px;height:44px;border:0;border-radius:50%;align-items:center;justify-content:center;color:#fff;text-decoration:none;flex:none;background:linear-gradient(45deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);box-shadow:3px 3px 0 rgba(10,16,36,.18);transition:transform .22s,box-shadow .22s,filter .22s}
+.header-ig .icon{width:20px;height:20px}
+.header-ig:hover{transform:translateY(-2px);box-shadow:4px 4px 0 rgba(10,16,36,.24);filter:brightness(1.06)}
 .header-cta{padding:12px 18px;font-size:12px;flex:none}
 .header-tel{padding:11px 16px;font-size:12px;box-shadow:3px 3px 0 rgba(10,16,36,.16)}
 .header-tel .icon{width:15px;height:15px}
